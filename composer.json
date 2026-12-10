@@ -1,0 +1,17 @@
+{
+  "name": "iomarsuleiman/manteq-php",
+  "description": "Official Manteq by Wareed PHP SDK",
+  "type": "library",
+  "license": "MIT",
+  "version": "0.1.0",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Manteq\\": "src/"
+    }
+  }
+}
